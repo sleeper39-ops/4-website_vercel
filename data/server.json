@@ -1,6 +1,6 @@
 {
     "online": 0,
-    "accounts": 32,
+    "accounts": 33,
     "characters": 60,
     "guilds": 4,
     "maps": [],
@@ -11,6 +11,6 @@
         "map": true,
         "online": true
     },
-    "updated_at": "2026-11-30T23:46:20+07:00",
-    "views": 163086
+    "updated_at": "2026-11-30T23:50:18+07:00",
+    "views": 163121
 }
