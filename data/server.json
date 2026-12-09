@@ -8,9 +8,9 @@
     "server": {
         "login": true,
         "char": true,
-        "map": true,
-        "online": true
+        "map": false,
+        "online": false
     },
-    "updated_at": "2026-12-08T15:54:18+07:00",
-    "views": 176726
+    "updated_at": "2026-12-09T18:30:23+07:00",
+    "views": 176732
 }
